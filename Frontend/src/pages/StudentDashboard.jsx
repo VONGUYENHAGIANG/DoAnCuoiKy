@@ -304,7 +304,7 @@ const StudentDashboard = () => {
                 </div>
             </div>
 
-            /* MODAL XEM CHI TIẾT MEDIA */
+            
             {viewingMedia && (
                 <div className="modal-overlay" onClick={handleCloseMedia}>
                     <div className="modal-content media-modal centered-modal" onClick={(e) => e.stopPropagation()}>
@@ -315,7 +315,7 @@ const StudentDashboard = () => {
                             {trendingMediaIds.includes(viewingMedia.id) && <span className="trending-badge-large">🔥 Nổi bật</span>}
                         </div>
 
-                        /* Nội dung Media: Căn giữa và phóng to */
+                        
                         <div className="media-modal-body centered-content">
                             {viewingMedia.type === 'video' ? (
                                 <div className="video-container large-view">
@@ -327,7 +327,7 @@ const StudentDashboard = () => {
                             )}
                         </div>
 
-                        /* Thanh tương tác Like/Dislike (Căn giữa) */
+                        
                         <div className="media-interaction-bar centered-bar">
                             <button 
                                 className={`btn-interact like ${userInteractions[viewingMedia.id] === 'like' ? 'active' : ''}`} 
